@@ -1,0 +1,17 @@
+{
+  "name": "claude-codex-usage-widget",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "workspace:setup": "npm ci",
+    "workspace:run": "npm run build:app && open \"dist.noindex/Claude Codex Usage.app\"",
+    "test": "node --test",
+    "build:app": "bash app/build.sh"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

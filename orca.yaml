@@ -1,0 +1,3 @@
+scripts:
+  setup: npm run workspace:setup
+setupAgentStartupPolicy: wait-for-setup
